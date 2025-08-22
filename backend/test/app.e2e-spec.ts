@@ -1,0 +1,35 @@
+import { Test, TestingModule } from '@nestjs/testing';
+import { INestApplication } from '@nestjs/common';
+import * as request from 'supertest';
+import { AppModule } from '../src/app.module';
+
+describe('AppController (e2e)', () => {
+  let app: INestApplication;
+
+  beforeEach(async () => {
+    const moduleFixture: TestingModule = await Test.createTestingModule({
+      imports: [AppModule],
+    }).compile();
+
+    app = moduleFixture.createNestApplication();
+    await app.init();
+  });
+
+  afterAll(async () => {
+    await app.close();
+  });
+
+  it('/risks/admin/test (GET)', () => {
+    return request(app.getHttpServer())
+      .get('/risks/admin/test')
+      .expect(200)
+      .expect({ ok: true });
+  });
+
+  it('/risks (GET) should return empty array initially', () => {
+    return request(app.getHttpServer())
+      .get('/risks')
+      .expect(200)
+      .expect([]);
+  });
+});
