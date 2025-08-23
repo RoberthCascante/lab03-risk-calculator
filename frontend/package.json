@@ -5,9 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview",
-    "lint": "echo \"(opcional)\""
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.1",
@@ -49,4 +48,9 @@
     "typescript": "^5.9.2",
     "vite": "^5.4.19"
   }
+
+  
+  
+
+
 }

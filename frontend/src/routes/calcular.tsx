@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import { Badge } from '@/components/ui/badge';
-import { CheckCircle, Circle, ArrowLeft, ArrowRight, Save, Download, FileText } from 'lucide-react';
+import { CheckCircle, ArrowLeft, ArrowRight, Save, Download, FileText } from 'lucide-react';
 import { QualitativeForm, QuantitativeForm, ResultsPanel } from '@/features/risk-calculator';
 import { useRiskContext } from '@/context/use-risk-context';
 import { saveRiskToStorage } from '@/lib/storage';
